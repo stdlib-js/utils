@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-22)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
 ### Features
 
+-   [`96e3245`](https://github.com/stdlib-js/stdlib/commit/96e324534b246ff813560e2cb2a95589cd740082) - add `utils/json-patch/base/set` [(#16380)](https://github.com/stdlib-js/stdlib/pull/16380)
 -   [`a6aa6d9`](https://github.com/stdlib-js/stdlib/commit/a6aa6d97df92d15c0262526367502ebd9d367036) - add `utils/json-pointer/has` [(#16246)](https://github.com/stdlib-js/stdlib/pull/16246)
 -   [`6514036`](https://github.com/stdlib-js/stdlib/commit/6514036b042522b853e8c77111fc8b7c2eaf42cc) - add `utils/json-pointer/get` [(#16245)](https://github.com/stdlib-js/stdlib/pull/16245)
 -   [`14e0c0a`](https://github.com/stdlib-js/stdlib/commit/14e0c0a39ad89aa89893c929bb24675fd6047e13) - add `utils/json-pointer/format` [(#15925)](https://github.com/stdlib-js/stdlib/pull/15925)
@@ -51,6 +52,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`96e3245`](https://github.com/stdlib-js/stdlib/commit/96e324534b246ff813560e2cb2a95589cd740082) - **feat:** add `utils/json-patch/base/set` [(#16380)](https://github.com/stdlib-js/stdlib/pull/16380) _(by Gururaj Gurram, Athan Reines)_
 -   [`83652c1`](https://github.com/stdlib-js/stdlib/commit/83652c1fc6effe086806e0fc9cefcf2a7d96ff82) - **refactor:** return `undefined` for nonexistent document locations [(#16676)](https://github.com/stdlib-js/stdlib/pull/16676) _(by Gururaj Gurram, Athan Reines)_
 -   [`d00c253`](https://github.com/stdlib-js/stdlib/commit/d00c25388d3c73d6fe3a272540e6686a4a86bb19) - **refactor:** add error handling for invalid escape sequences [(#16677)](https://github.com/stdlib-js/stdlib/pull/16677) _(by Gururaj Gurram)_
 -   [`4ce7668`](https://github.com/stdlib-js/stdlib/commit/4ce7668d098bf469feb7d67026e2480fc26de84a) - **docs:** update throws annotations [(#16597)](https://github.com/stdlib-js/stdlib/pull/16597) _(by Philipp Burckhardt, Athan Reines)_
