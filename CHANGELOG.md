@@ -54,6 +54,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`7de329f`](https://github.com/stdlib-js/stdlib/commit/7de329ff92182d419158a78cd72e37c32f26e2eb) - **refactor:** replace logic for pointer resolution [(#17104)](https://github.com/stdlib-js/stdlib/pull/17104) _(by Gururaj Gurram, Athan Reines)_
 -   [`fab9f3d`](https://github.com/stdlib-js/stdlib/commit/fab9f3d30f4f227e16cc5fbb76503204c96e2ee1) - **feat:** add `utils/json-pointer/base/assert/is-array-of-safe-tokens` [(#17263)](https://github.com/stdlib-js/stdlib/pull/17263) _(by Gururaj Gurram)_
 -   [`008bd34`](https://github.com/stdlib-js/stdlib/commit/008bd34951ff5893bbc21eea4ff902b397d53dc9) - **feat:** add `utils/json-patch/base/insert` [(#16389)](https://github.com/stdlib-js/stdlib/pull/16389) _(by Gururaj Gurram, Athan Reines)_
 -   [`96e3245`](https://github.com/stdlib-js/stdlib/commit/96e324534b246ff813560e2cb2a95589cd740082) - **feat:** add `utils/json-patch/base/set` [(#16380)](https://github.com/stdlib-js/stdlib/pull/16380) _(by Gururaj Gurram, Athan Reines)_
