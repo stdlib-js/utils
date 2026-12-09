@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-30)
+## Unreleased (2026-12-09)
 
 <section class="features">
 
 ### Features
 
+-   [`fab9f3d`](https://github.com/stdlib-js/stdlib/commit/fab9f3d30f4f227e16cc5fbb76503204c96e2ee1) - add `utils/json-pointer/base/assert/is-array-of-safe-tokens` [(#17263)](https://github.com/stdlib-js/stdlib/pull/17263)
 -   [`008bd34`](https://github.com/stdlib-js/stdlib/commit/008bd34951ff5893bbc21eea4ff902b397d53dc9) - add `utils/json-patch/base/insert` [(#16389)](https://github.com/stdlib-js/stdlib/pull/16389)
 -   [`96e3245`](https://github.com/stdlib-js/stdlib/commit/96e324534b246ff813560e2cb2a95589cd740082) - add `utils/json-patch/base/set` [(#16380)](https://github.com/stdlib-js/stdlib/pull/16380)
 -   [`a6aa6d9`](https://github.com/stdlib-js/stdlib/commit/a6aa6d97df92d15c0262526367502ebd9d367036) - add `utils/json-pointer/has` [(#16246)](https://github.com/stdlib-js/stdlib/pull/16246)
@@ -53,6 +54,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`fab9f3d`](https://github.com/stdlib-js/stdlib/commit/fab9f3d30f4f227e16cc5fbb76503204c96e2ee1) - **feat:** add `utils/json-pointer/base/assert/is-array-of-safe-tokens` [(#17263)](https://github.com/stdlib-js/stdlib/pull/17263) _(by Gururaj Gurram)_
 -   [`008bd34`](https://github.com/stdlib-js/stdlib/commit/008bd34951ff5893bbc21eea4ff902b397d53dc9) - **feat:** add `utils/json-patch/base/insert` [(#16389)](https://github.com/stdlib-js/stdlib/pull/16389) _(by Gururaj Gurram, Athan Reines)_
 -   [`96e3245`](https://github.com/stdlib-js/stdlib/commit/96e324534b246ff813560e2cb2a95589cd740082) - **feat:** add `utils/json-patch/base/set` [(#16380)](https://github.com/stdlib-js/stdlib/pull/16380) _(by Gururaj Gurram, Athan Reines)_
 -   [`83652c1`](https://github.com/stdlib-js/stdlib/commit/83652c1fc6effe086806e0fc9cefcf2a7d96ff82) - **refactor:** return `undefined` for nonexistent document locations [(#16676)](https://github.com/stdlib-js/stdlib/pull/16676) _(by Gururaj Gurram, Athan Reines)_
