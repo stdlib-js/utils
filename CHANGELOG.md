@@ -54,6 +54,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`00d33ac`](https://github.com/stdlib-js/stdlib/commit/00d33ac1505870399f5fe530a8c58a8d8fdc4d8a) - **refactor:** update error handling and tests [(#17171)](https://github.com/stdlib-js/stdlib/pull/17171) _(by Gururaj Gurram)_
 -   [`f01cf68`](https://github.com/stdlib-js/stdlib/commit/f01cf6837f26b52034ef15f4bd7a3132cc4d5e60) - **refactor:** update error handling and tests [(#17170)](https://github.com/stdlib-js/stdlib/pull/17170) _(by Gururaj Gurram)_
 -   [`edb305a`](https://github.com/stdlib-js/stdlib/commit/edb305a5861f7076a1469b8acda419464dcb685b) - **refactor:** replace logic for pointer resolution [(#17106)](https://github.com/stdlib-js/stdlib/pull/17106) _(by Gururaj Gurram, Athan Reines)_
 -   [`7de329f`](https://github.com/stdlib-js/stdlib/commit/7de329ff92182d419158a78cd72e37c32f26e2eb) - **refactor:** replace logic for pointer resolution [(#17104)](https://github.com/stdlib-js/stdlib/pull/17104) _(by Gururaj Gurram, Athan Reines)_
