@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
@@ -54,6 +54,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`92849a5`](https://github.com/stdlib-js/stdlib/commit/92849a5f92f04b012913d2d75085495555756066) - **chore:** add keywords [(#17166)](https://github.com/stdlib-js/stdlib/pull/17166) _(by Philipp Burckhardt)_
 -   [`e5dc58e`](https://github.com/stdlib-js/stdlib/commit/e5dc58e8eaa952c550ef56ca948717cdf2ddfc9a) - **refactor:** replace isSafeToken with isArrayOfSafeTokens for token validation [(#17269)](https://github.com/stdlib-js/stdlib/pull/17269) _(by Gururaj Gurram)_
 -   [`00d33ac`](https://github.com/stdlib-js/stdlib/commit/00d33ac1505870399f5fe530a8c58a8d8fdc4d8a) - **refactor:** update error handling and tests [(#17171)](https://github.com/stdlib-js/stdlib/pull/17171) _(by Gururaj Gurram)_
 -   [`f01cf68`](https://github.com/stdlib-js/stdlib/commit/f01cf6837f26b52034ef15f4bd7a3132cc4d5e60) - **refactor:** update error handling and tests [(#17170)](https://github.com/stdlib-js/stdlib/pull/17170) _(by Gururaj Gurram)_
