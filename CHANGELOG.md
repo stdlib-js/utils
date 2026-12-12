@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-12)
 
 <section class="features">
 
@@ -29,6 +29,7 @@
 
 ### Bug Fixes
 
+-   [`7df499a`](https://github.com/stdlib-js/stdlib/commit/7df499a5ef42c671e5e46e314ac3c89b9d2bb4de) - use `ArrayCallback` for the `assign` thisArg type [(#12395)](https://github.com/stdlib-js/stdlib/pull/12395)
 -   [`a3ef833`](https://github.com/stdlib-js/stdlib/commit/a3ef8332fc0b02f15802a6edb81df0ede5457fc6) - add support for `d`, `s`, `u`, and `v` regexp flags [(#16543)](https://github.com/stdlib-js/stdlib/pull/16543)
 -   [`ed03196`](https://github.com/stdlib-js/stdlib/commit/ed031969ed59525f9ce7418f9375a26fb70a4a89) - ensure valid indexing of arguments array [(#15922)](https://github.com/stdlib-js/stdlib/pull/15922)
 
@@ -54,6 +55,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`7df499a`](https://github.com/stdlib-js/stdlib/commit/7df499a5ef42c671e5e46e314ac3c89b9d2bb4de) - **fix:** use `ArrayCallback` for the `assign` thisArg type [(#12395)](https://github.com/stdlib-js/stdlib/pull/12395) _(by Philipp Burckhardt)_
 -   [`92849a5`](https://github.com/stdlib-js/stdlib/commit/92849a5f92f04b012913d2d75085495555756066) - **chore:** add keywords [(#17166)](https://github.com/stdlib-js/stdlib/pull/17166) _(by Philipp Burckhardt)_
 -   [`e5dc58e`](https://github.com/stdlib-js/stdlib/commit/e5dc58e8eaa952c550ef56ca948717cdf2ddfc9a) - **refactor:** replace isSafeToken with isArrayOfSafeTokens for token validation [(#17269)](https://github.com/stdlib-js/stdlib/pull/17269) _(by Gururaj Gurram)_
 -   [`00d33ac`](https://github.com/stdlib-js/stdlib/commit/00d33ac1505870399f5fe530a8c58a8d8fdc4d8a) - **refactor:** update error handling and tests [(#17171)](https://github.com/stdlib-js/stdlib/pull/17171) _(by Gururaj Gurram)_
