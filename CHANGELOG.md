@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`881d337`](https://github.com/stdlib-js/stdlib/commit/881d337976479e86d8d6dd1f443ba078f7680bb7) - add `utils/json-patch/base/unset` [(#16388)](https://github.com/stdlib-js/stdlib/pull/16388)
 -   [`cb8c2e5`](https://github.com/stdlib-js/stdlib/commit/cb8c2e52e736fb28f4df148a1b523a0a6e3201b3) - add `utils/json-patch/ops/assert` [(#17290)](https://github.com/stdlib-js/stdlib/pull/17290)
 -   [`5ef26ed`](https://github.com/stdlib-js/stdlib/commit/5ef26ed755bcf9bdf914439e071c43bc5ff0c463) - add `utils/json-patch/ops/copy` [(#17281)](https://github.com/stdlib-js/stdlib/pull/17281)
 -   [`34fdb51`](https://github.com/stdlib-js/stdlib/commit/34fdb512f9b9bc554db19f058f31df01947d4b09) - add `utils/json-patch/ops/replace` [(#17256)](https://github.com/stdlib-js/stdlib/pull/17256)
@@ -59,6 +60,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`881d337`](https://github.com/stdlib-js/stdlib/commit/881d337976479e86d8d6dd1f443ba078f7680bb7) - **feat:** add `utils/json-patch/base/unset` [(#16388)](https://github.com/stdlib-js/stdlib/pull/16388) _(by Gururaj Gurram, Athan Reines)_
 -   [`cb8c2e5`](https://github.com/stdlib-js/stdlib/commit/cb8c2e52e736fb28f4df148a1b523a0a6e3201b3) - **feat:** add `utils/json-patch/ops/assert` [(#17290)](https://github.com/stdlib-js/stdlib/pull/17290) _(by Gururaj Gurram, Athan Reines)_
 -   [`5ef26ed`](https://github.com/stdlib-js/stdlib/commit/5ef26ed755bcf9bdf914439e071c43bc5ff0c463) - **feat:** add `utils/json-patch/ops/copy` [(#17281)](https://github.com/stdlib-js/stdlib/pull/17281) _(by Gururaj Gurram, Athan Reines)_
 -   [`34fdb51`](https://github.com/stdlib-js/stdlib/commit/34fdb512f9b9bc554db19f058f31df01947d4b09) - **feat:** add `utils/json-patch/ops/replace` [(#17256)](https://github.com/stdlib-js/stdlib/pull/17256) _(by Gururaj Gurram, Athan Reines)_
