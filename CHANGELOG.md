@@ -10,6 +10,7 @@
 
 ### Features
 
+-   [`668e341`](https://github.com/stdlib-js/stdlib/commit/668e341be7769899c3af920c089d397bec150bd9) - add `utils/json-patch/ops/add` [(#17246)](https://github.com/stdlib-js/stdlib/pull/17246)
 -   [`fab9f3d`](https://github.com/stdlib-js/stdlib/commit/fab9f3d30f4f227e16cc5fbb76503204c96e2ee1) - add `utils/json-pointer/base/assert/is-array-of-safe-tokens` [(#17263)](https://github.com/stdlib-js/stdlib/pull/17263)
 -   [`008bd34`](https://github.com/stdlib-js/stdlib/commit/008bd34951ff5893bbc21eea4ff902b397d53dc9) - add `utils/json-patch/base/insert` [(#16389)](https://github.com/stdlib-js/stdlib/pull/16389)
 -   [`96e3245`](https://github.com/stdlib-js/stdlib/commit/96e324534b246ff813560e2cb2a95589cd740082) - add `utils/json-patch/base/set` [(#16380)](https://github.com/stdlib-js/stdlib/pull/16380)
@@ -55,6 +56,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`668e341`](https://github.com/stdlib-js/stdlib/commit/668e341be7769899c3af920c089d397bec150bd9) - **feat:** add `utils/json-patch/ops/add` [(#17246)](https://github.com/stdlib-js/stdlib/pull/17246) _(by Gururaj Gurram, Athan Reines)_
 -   [`19ab495`](https://github.com/stdlib-js/stdlib/commit/19ab4955990b3711db3f0b6bc68b7b63edc20e9c) - **bench:** add benchmark [(#15245)](https://github.com/stdlib-js/stdlib/pull/15245) _(by Philipp Burckhardt)_
 -   [`7df499a`](https://github.com/stdlib-js/stdlib/commit/7df499a5ef42c671e5e46e314ac3c89b9d2bb4de) - **fix:** use `ArrayCallback` for the `assign` thisArg type [(#12395)](https://github.com/stdlib-js/stdlib/pull/12395) _(by Philipp Burckhardt)_
 -   [`92849a5`](https://github.com/stdlib-js/stdlib/commit/92849a5f92f04b012913d2d75085495555756066) - **chore:** add keywords [(#17166)](https://github.com/stdlib-js/stdlib/pull/17166) _(by Philipp Burckhardt)_
