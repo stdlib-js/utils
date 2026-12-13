@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-12)
+## Unreleased (2026-12-13)
 
 <section class="features">
 
 ### Features
 
+-   [`3def2bc`](https://github.com/stdlib-js/stdlib/commit/3def2bcbab025f32feec1407c1298aa9594b618b) - add `utils/json-patch/validate` [(#17433)](https://github.com/stdlib-js/stdlib/pull/17433)
 -   [`158b0eb`](https://github.com/stdlib-js/stdlib/commit/158b0eb06ef6849a1898804ba411afe9f0f0b239) - add `utils/json-patch/ops/move` [(#17280)](https://github.com/stdlib-js/stdlib/pull/17280)
 -   [`78017e2`](https://github.com/stdlib-js/stdlib/commit/78017e2583d65478efbef6ef091b4711e2067295) - add `utils/json-patch/ops/remove` [(#17249)](https://github.com/stdlib-js/stdlib/pull/17249)
 -   [`881d337`](https://github.com/stdlib-js/stdlib/commit/881d337976479e86d8d6dd1f443ba078f7680bb7) - add `utils/json-patch/base/unset` [(#16388)](https://github.com/stdlib-js/stdlib/pull/16388)
@@ -62,6 +63,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`3def2bc`](https://github.com/stdlib-js/stdlib/commit/3def2bcbab025f32feec1407c1298aa9594b618b) - **feat:** add `utils/json-patch/validate` [(#17433)](https://github.com/stdlib-js/stdlib/pull/17433) _(by Gururaj Gurram, Athan Reines)_
 -   [`158b0eb`](https://github.com/stdlib-js/stdlib/commit/158b0eb06ef6849a1898804ba411afe9f0f0b239) - **feat:** add `utils/json-patch/ops/move` [(#17280)](https://github.com/stdlib-js/stdlib/pull/17280) _(by Gururaj Gurram)_
 -   [`78017e2`](https://github.com/stdlib-js/stdlib/commit/78017e2583d65478efbef6ef091b4711e2067295) - **feat:** add `utils/json-patch/ops/remove` [(#17249)](https://github.com/stdlib-js/stdlib/pull/17249) _(by Gururaj Gurram, Athan Reines)_
 -   [`881d337`](https://github.com/stdlib-js/stdlib/commit/881d337976479e86d8d6dd1f443ba078f7680bb7) - **feat:** add `utils/json-patch/base/unset` [(#16388)](https://github.com/stdlib-js/stdlib/pull/16388) _(by Gururaj Gurram, Athan Reines)_
