@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-13)
+## Unreleased (2026-12-29)
 
 <section class="features">
 
@@ -38,6 +38,7 @@
 
 ### Bug Fixes
 
+-   [`d57e39b`](https://github.com/stdlib-js/stdlib/commit/d57e39b88844ad74fd53e485860b5609628d4515) - handle empty input and reject out-of-range indices [(#17935)](https://github.com/stdlib-js/stdlib/pull/17935)
 -   [`7df499a`](https://github.com/stdlib-js/stdlib/commit/7df499a5ef42c671e5e46e314ac3c89b9d2bb4de) - use `ArrayCallback` for the `assign` thisArg type [(#12395)](https://github.com/stdlib-js/stdlib/pull/12395)
 -   [`a3ef833`](https://github.com/stdlib-js/stdlib/commit/a3ef8332fc0b02f15802a6edb81df0ede5457fc6) - add support for `d`, `s`, `u`, and `v` regexp flags [(#16543)](https://github.com/stdlib-js/stdlib/pull/16543)
 -   [`ed03196`](https://github.com/stdlib-js/stdlib/commit/ed031969ed59525f9ce7418f9375a26fb70a4a89) - ensure valid indexing of arguments array [(#15922)](https://github.com/stdlib-js/stdlib/pull/15922)
@@ -50,9 +51,9 @@
 
 ### Closed Issues
 
-A total of 10 issues were closed in this release:
+A total of 11 issues were closed in this release:
 
-[#11209](https://github.com/stdlib-js/stdlib/issues/11209), [#12434](https://github.com/stdlib-js/stdlib/issues/12434), [#12859](https://github.com/stdlib-js/stdlib/issues/12859), [#12977](https://github.com/stdlib-js/stdlib/issues/12977), [#13224](https://github.com/stdlib-js/stdlib/issues/13224), [#13366](https://github.com/stdlib-js/stdlib/issues/13366), [#13763](https://github.com/stdlib-js/stdlib/issues/13763), [#14273](https://github.com/stdlib-js/stdlib/issues/14273), [#15438](https://github.com/stdlib-js/stdlib/issues/15438), [#15921](https://github.com/stdlib-js/stdlib/issues/15921)
+[#11209](https://github.com/stdlib-js/stdlib/issues/11209), [#12434](https://github.com/stdlib-js/stdlib/issues/12434), [#12859](https://github.com/stdlib-js/stdlib/issues/12859), [#12977](https://github.com/stdlib-js/stdlib/issues/12977), [#13224](https://github.com/stdlib-js/stdlib/issues/13224), [#13366](https://github.com/stdlib-js/stdlib/issues/13366), [#13763](https://github.com/stdlib-js/stdlib/issues/13763), [#14273](https://github.com/stdlib-js/stdlib/issues/14273), [#15438](https://github.com/stdlib-js/stdlib/issues/15438), [#15921](https://github.com/stdlib-js/stdlib/issues/15921), [#17934](https://github.com/stdlib-js/stdlib/issues/17934)
 
 </section>
 
@@ -64,6 +65,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`d57e39b`](https://github.com/stdlib-js/stdlib/commit/d57e39b88844ad74fd53e485860b5609628d4515) - **fix:** handle empty input and reject out-of-range indices [(#17935)](https://github.com/stdlib-js/stdlib/pull/17935) _(by Abhay Siri A M)_
 -   [`8418eb7`](https://github.com/stdlib-js/stdlib/commit/8418eb751934a3acf1808cc0b1519e81458087ee) - **feat:** add `utils/json-patch/apply` [(#17436)](https://github.com/stdlib-js/stdlib/pull/17436) _(by Gururaj Gurram, Athan Reines)_
 -   [`3def2bc`](https://github.com/stdlib-js/stdlib/commit/3def2bcbab025f32feec1407c1298aa9594b618b) - **feat:** add `utils/json-patch/validate` [(#17433)](https://github.com/stdlib-js/stdlib/pull/17433) _(by Gururaj Gurram, Athan Reines)_
 -   [`158b0eb`](https://github.com/stdlib-js/stdlib/commit/158b0eb06ef6849a1898804ba411afe9f0f0b239) - **feat:** add `utils/json-patch/ops/move` [(#17280)](https://github.com/stdlib-js/stdlib/pull/17280) _(by Gururaj Gurram)_
@@ -128,8 +130,9 @@ A total of 10 issues were closed in this release:
 
 ### Contributors
 
-A total of 14 people contributed to this release. Thank you to the following contributors:
+A total of 15 people contributed to this release. Thank you to the following contributors:
 
+-   Abhay Siri A M
 -   Andrey Rodrigues
 -   Athan Reines
 -   Gururaj Gurram
