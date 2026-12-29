@@ -65,6 +65,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`0053b6a`](https://github.com/stdlib-js/stdlib/commit/0053b6a7ab89e05e1dde62d1050b021aa84d56d6) - **docs:** fix examples in `utils/async` TypeScript declarations [(#17990)](https://github.com/stdlib-js/stdlib/pull/17990) _(by DaKsH, Athan Reines)_
 -   [`d57e39b`](https://github.com/stdlib-js/stdlib/commit/d57e39b88844ad74fd53e485860b5609628d4515) - **fix:** handle empty input and reject out-of-range indices [(#17935)](https://github.com/stdlib-js/stdlib/pull/17935) _(by Abhay Siri A M)_
 -   [`8418eb7`](https://github.com/stdlib-js/stdlib/commit/8418eb751934a3acf1808cc0b1519e81458087ee) - **feat:** add `utils/json-patch/apply` [(#17436)](https://github.com/stdlib-js/stdlib/pull/17436) _(by Gururaj Gurram, Athan Reines)_
 -   [`3def2bc`](https://github.com/stdlib-js/stdlib/commit/3def2bcbab025f32feec1407c1298aa9594b618b) - **feat:** add `utils/json-patch/validate` [(#17433)](https://github.com/stdlib-js/stdlib/pull/17433) _(by Gururaj Gurram, Athan Reines)_
@@ -130,11 +131,12 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 15 people contributed to this release. Thank you to the following contributors:
+A total of 16 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Andrey Rodrigues
 -   Athan Reines
+-   DaKsH
 -   Gururaj Gurram
 -   Jean Carlos Vargas
 -   Krishna Sharma
