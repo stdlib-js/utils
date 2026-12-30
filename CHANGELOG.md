@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-29)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
 ### Features
 
+-   [`e020578`](https://github.com/stdlib-js/stdlib/commit/e0205786a6ed5dcc19bc9d8bc9764fc8e27342db) - add `utils/json-patch/base/shallow-copy` [(#18030)](https://github.com/stdlib-js/stdlib/pull/18030)
 -   [`8418eb7`](https://github.com/stdlib-js/stdlib/commit/8418eb751934a3acf1808cc0b1519e81458087ee) - add `utils/json-patch/apply` [(#17436)](https://github.com/stdlib-js/stdlib/pull/17436)
 -   [`3def2bc`](https://github.com/stdlib-js/stdlib/commit/3def2bcbab025f32feec1407c1298aa9594b618b) - add `utils/json-patch/validate` [(#17433)](https://github.com/stdlib-js/stdlib/pull/17433)
 -   [`158b0eb`](https://github.com/stdlib-js/stdlib/commit/158b0eb06ef6849a1898804ba411afe9f0f0b239) - add `utils/json-patch/ops/move` [(#17280)](https://github.com/stdlib-js/stdlib/pull/17280)
@@ -65,6 +66,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`e020578`](https://github.com/stdlib-js/stdlib/commit/e0205786a6ed5dcc19bc9d8bc9764fc8e27342db) - **feat:** add `utils/json-patch/base/shallow-copy` [(#18030)](https://github.com/stdlib-js/stdlib/pull/18030) _(by Gururaj Gurram, Athan Reines)_
 -   [`0053b6a`](https://github.com/stdlib-js/stdlib/commit/0053b6a7ab89e05e1dde62d1050b021aa84d56d6) - **docs:** fix examples in `utils/async` TypeScript declarations [(#17990)](https://github.com/stdlib-js/stdlib/pull/17990) _(by DaKsH, Athan Reines)_
 -   [`d57e39b`](https://github.com/stdlib-js/stdlib/commit/d57e39b88844ad74fd53e485860b5609628d4515) - **fix:** handle empty input and reject out-of-range indices [(#17935)](https://github.com/stdlib-js/stdlib/pull/17935) _(by Abhay Siri A M)_
 -   [`8418eb7`](https://github.com/stdlib-js/stdlib/commit/8418eb751934a3acf1808cc0b1519e81458087ee) - **feat:** add `utils/json-patch/apply` [(#17436)](https://github.com/stdlib-js/stdlib/pull/17436) _(by Gururaj Gurram, Athan Reines)_
