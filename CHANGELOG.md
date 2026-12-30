@@ -66,6 +66,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`44e14fd`](https://github.com/stdlib-js/stdlib/commit/44e14fde307103be99cb3c4e0e00a99f6061d77e) - **docs:** update examples [(#18047)](https://github.com/stdlib-js/stdlib/pull/18047) _(by stdlib-bot)_
 -   [`e020578`](https://github.com/stdlib-js/stdlib/commit/e0205786a6ed5dcc19bc9d8bc9764fc8e27342db) - **feat:** add `utils/json-patch/base/shallow-copy` [(#18030)](https://github.com/stdlib-js/stdlib/pull/18030) _(by Gururaj Gurram, Athan Reines)_
 -   [`0053b6a`](https://github.com/stdlib-js/stdlib/commit/0053b6a7ab89e05e1dde62d1050b021aa84d56d6) - **docs:** fix examples in `utils/async` TypeScript declarations [(#17990)](https://github.com/stdlib-js/stdlib/pull/17990) _(by DaKsH, Athan Reines)_
 -   [`d57e39b`](https://github.com/stdlib-js/stdlib/commit/d57e39b88844ad74fd53e485860b5609628d4515) - **fix:** handle empty input and reject out-of-range indices [(#17935)](https://github.com/stdlib-js/stdlib/pull/17935) _(by Abhay Siri A M)_
