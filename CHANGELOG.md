@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-30)
+## Unreleased (2027-01-02)
 
 <section class="features">
 
@@ -39,6 +39,8 @@
 
 ### Bug Fixes
 
+-   [`414bdca`](https://github.com/stdlib-js/stdlib/commit/414bdcacceced66a4b9be0e1513dc4ac50733176) - replace `utils/copy` with `shallow-copy` in `utils/json-patch/base/*` [(#18202)](https://github.com/stdlib-js/stdlib/pull/18202)
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135)
 -   [`d57e39b`](https://github.com/stdlib-js/stdlib/commit/d57e39b88844ad74fd53e485860b5609628d4515) - handle empty input and reject out-of-range indices [(#17935)](https://github.com/stdlib-js/stdlib/pull/17935)
 -   [`7df499a`](https://github.com/stdlib-js/stdlib/commit/7df499a5ef42c671e5e46e314ac3c89b9d2bb4de) - use `ArrayCallback` for the `assign` thisArg type [(#12395)](https://github.com/stdlib-js/stdlib/pull/12395)
 -   [`a3ef833`](https://github.com/stdlib-js/stdlib/commit/a3ef8332fc0b02f15802a6edb81df0ede5457fc6) - add support for `d`, `s`, `u`, and `v` regexp flags [(#16543)](https://github.com/stdlib-js/stdlib/pull/16543)
@@ -52,9 +54,9 @@
 
 ### Closed Issues
 
-A total of 11 issues were closed in this release:
+A total of 12 issues were closed in this release:
 
-[#11209](https://github.com/stdlib-js/stdlib/issues/11209), [#12434](https://github.com/stdlib-js/stdlib/issues/12434), [#12859](https://github.com/stdlib-js/stdlib/issues/12859), [#12977](https://github.com/stdlib-js/stdlib/issues/12977), [#13224](https://github.com/stdlib-js/stdlib/issues/13224), [#13366](https://github.com/stdlib-js/stdlib/issues/13366), [#13763](https://github.com/stdlib-js/stdlib/issues/13763), [#14273](https://github.com/stdlib-js/stdlib/issues/14273), [#15438](https://github.com/stdlib-js/stdlib/issues/15438), [#15921](https://github.com/stdlib-js/stdlib/issues/15921), [#17934](https://github.com/stdlib-js/stdlib/issues/17934)
+[#11209](https://github.com/stdlib-js/stdlib/issues/11209), [#12434](https://github.com/stdlib-js/stdlib/issues/12434), [#12859](https://github.com/stdlib-js/stdlib/issues/12859), [#12977](https://github.com/stdlib-js/stdlib/issues/12977), [#13224](https://github.com/stdlib-js/stdlib/issues/13224), [#13366](https://github.com/stdlib-js/stdlib/issues/13366), [#13763](https://github.com/stdlib-js/stdlib/issues/13763), [#14273](https://github.com/stdlib-js/stdlib/issues/14273), [#15438](https://github.com/stdlib-js/stdlib/issues/15438), [#15921](https://github.com/stdlib-js/stdlib/issues/15921), [#17514](https://github.com/stdlib-js/stdlib/issues/17514), [#17934](https://github.com/stdlib-js/stdlib/issues/17934)
 
 </section>
 
@@ -66,6 +68,8 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`414bdca`](https://github.com/stdlib-js/stdlib/commit/414bdcacceced66a4b9be0e1513dc4ac50733176) - **fix:** replace `utils/copy` with `shallow-copy` in `utils/json-patch/base/*` [(#18202)](https://github.com/stdlib-js/stdlib/pull/18202) _(by Gururaj Gurram)_
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - **fix:** correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135) _(by Uday Gund)_
 -   [`44e14fd`](https://github.com/stdlib-js/stdlib/commit/44e14fde307103be99cb3c4e0e00a99f6061d77e) - **docs:** update examples [(#18047)](https://github.com/stdlib-js/stdlib/pull/18047) _(by stdlib-bot)_
 -   [`e020578`](https://github.com/stdlib-js/stdlib/commit/e0205786a6ed5dcc19bc9d8bc9764fc8e27342db) - **feat:** add `utils/json-patch/base/shallow-copy` [(#18030)](https://github.com/stdlib-js/stdlib/pull/18030) _(by Gururaj Gurram, Athan Reines)_
 -   [`0053b6a`](https://github.com/stdlib-js/stdlib/commit/0053b6a7ab89e05e1dde62d1050b021aa84d56d6) - **docs:** fix examples in `utils/async` TypeScript declarations [(#17990)](https://github.com/stdlib-js/stdlib/pull/17990) _(by DaKsH, Athan Reines)_
@@ -134,7 +138,7 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 16 people contributed to this release. Thank you to the following contributors:
+A total of 17 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Andrey Rodrigues
@@ -150,6 +154,7 @@ A total of 16 people contributed to this release. Thank you to the following con
 -   Philipp Burckhardt
 -   Rajan Pantha
 -   Sathwik Vemula
+-   Uday Gund
 -   pragyan shankar
 -   titanniya542-spec
 
